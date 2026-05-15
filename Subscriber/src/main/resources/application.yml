@@ -1,0 +1,10 @@
+spring:
+  cloud:
+    stream:
+      bindings:
+        processOrder-in-0:
+          destination: my-spring-cloud-stream-topic001
+
+
+  kafka:
+    bootstrap-servers: localhost:9092
